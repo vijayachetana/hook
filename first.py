@@ -1,2 +1,2 @@
 print("vijay")
-print("chetan")
+print("chetana")
