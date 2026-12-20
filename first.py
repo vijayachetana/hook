@@ -1,2 +1,3 @@
 print("vijay")
+print("vijaya")
 
